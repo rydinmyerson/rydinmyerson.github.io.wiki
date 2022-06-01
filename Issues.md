@@ -10,5 +10,6 @@ Here's a minimal solution:
 - https://www.scriptverse.academy/tutorials/js-add-remove-class.html https://developer.mozilla.org/en-US/docs/Web/API/Element/nextElementSibling https://www.w3schools.com/jsref/prop_element_firstelementchild.asp and https://javascript.info/settimeout-setinterval to cycle through
 - make the tooltip more subtle (white-space: nowrap; width: 5px 10px; change background and border and arrow and text colors)
 - remove the social-links-info
-- for this to work I need to choose a softer grey for the highlight, a slower transition and I MUST find how to fade the tooltip in and out and to fade the icon out as well
+- for this to work I need to choose a softer grey for the highlight, a slower transition and I MUST find how to fade the tooltip in and out (and to fade the icon out as well): https://stackoverflow.com/a/27345472, https://stackoverflow.com/questions/27900053/css-transition-with-visibility-not-working, it's not clear how the z-index thing would work but in theory it doesn't matter
+- accessibility: https://stackoverflow.com/questions/4796752/how-to-hide-any-element-from-page-only-from-screenreader-but-not-from-page-for-n#13581900, http://web-accessibility.carnegiemuseums.org/code/svg/
 It would be nice to set the highlight based on the mouseover at some point
