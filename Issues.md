@@ -13,3 +13,7 @@ Here's a minimal solution:
 - for this to work I need to choose a softer grey for the highlight, a slower transition and I MUST find how to fade the tooltip in and out (and to fade the icon out as well): https://stackoverflow.com/a/27345472, https://stackoverflow.com/questions/27900053/css-transition-with-visibility-not-working, it's not clear how the z-index thing would work but in theory it doesn't matter
 - accessibility: https://stackoverflow.com/questions/4796752/how-to-hide-any-element-from-page-only-from-screenreader-but-not-from-page-for-n#13581900, http://web-accessibility.carnegiemuseums.org/code/svg/
 It would be nice to set the highlight based on the mouseover at some point
+
+It would be nice to work up the HCM talks as an event schema or whatever
+
+I'd like to have a plain version of the page accessible by a little link in the top right
