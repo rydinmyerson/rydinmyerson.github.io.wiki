@@ -1,6 +1,8 @@
 accessibility: https://stackoverflow.com/questions/4796752/how-to-hide-any-element-from-page-only-from-screenreader-but-not-from-page-for-n#13581900, http://web-accessibility.carnegiemuseums.org/code/svg/
 
-It would be nice to set the spotlight to carry on from the last mouseover at some point
+For mobile-size screens, the tooltips should display underneath the icons instead of alongside
+
+It would be nice to set the spotlight to carry on from the last mouseover
 
 It would be nice to work up the HCM talks as an event schema or whatever
 
