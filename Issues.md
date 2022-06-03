@@ -2,6 +2,10 @@ accessibility: https://stackoverflow.com/questions/4796752/how-to-hide-any-eleme
 
 add link to email sigs
 
+add links to collaborators pages (which means having them as separate people)
+
+consider making ORCID logo grey
+
 check webmaster tools - do I need tracking?
 
 move CV from dropbox to something faster (onedrive?)
