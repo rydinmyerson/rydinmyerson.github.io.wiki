@@ -1,10 +1,7 @@
 accessibility: https://stackoverflow.com/questions/4796752/how-to-hide-any-element-from-page-only-from-screenreader-but-not-from-page-for-n#13581900, http://web-accessibility.carnegiemuseums.org/code/svg/
 
-add links to collaborators pages (which means having them as separate people)
-https://stackoverflow.com/a/36422786
-"Do something special on the Nth iteration of the loop:" at https://www.codingthewheel.com/how-to/advanced-looping-in-liquid-and-jekyll/
-
 move CV from dropbox to something faster (onedrive?)
+Good or bad idea to let the PDF get indexed?
 
 It would be nice to set the spotlight to carry on from the last mouseover
 
