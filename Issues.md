@@ -4,6 +4,6 @@ At some point I should link to https://warwick.ac.uk/fac/sci/maths/currentstuden
 
 It would be nice to set the spotlight to carry on from the last mouseover
 
-It would be nice to work up the HCM talks as an event schema or whatever, and the ECF link as a funding schema
+It would be nice to work up the HCM talks as an event schema or whatever, and the ECF link as a proper funding schema, and Nuno as a Person that I Know
 
 I'd like to have a plain version of the page accessible by a little link in the top right
