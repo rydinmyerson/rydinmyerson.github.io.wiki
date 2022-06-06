@@ -1,6 +1,9 @@
 move CV from dropbox to the website itself? Might be faster but also, then I have to fiddle about deciding if it gets indexed
 
-At some point I should link to https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/lecturers/ma469r/topics
+At some point I should link to https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/lecturers/ma469r/topics, I guess at the same time that I add other research students
+
+HESA id: 2011630740653
+I should add that as an identifier, alongside my arxiv and ORCID id's - I can check that it's OK to use the url for those last two?
 
 It would be nice to set the spotlight to carry on from the last mouseover
 
