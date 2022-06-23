@@ -1,6 +1,6 @@
 move CV from dropbox to the website itself? Might be faster but also, then I have to fiddle about deciding if it gets indexed
 
-Now that I know about the <link itemprop="isPartOf" href="#id" /> syntax, there are a few things I could do differently.
+I could add https://staging2.podcasts.ox.ac.uk/prime-number-theorem-0
 
 At some point I should link to https://warwick.ac.uk/fac/sci/maths/currentstudents/ughandbook/lecturers/ma469r/topics, I guess at the same time that I add other research students
 
